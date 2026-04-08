@@ -1,0 +1,135 @@
+:root {
+  --bg: #0a1226;
+  --card: #141f3c;
+  --line: #2b3f6a;
+  --text: #e8f0ff;
+  --muted: #9db0d8;
+  --accent: #4cd8ff;
+  --accent2: #8fff9c;
+  --error: #ff8ba0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top right, #1d2d55, var(--bg) 50%, #070c1d 100%);
+}
+
+.app-shell {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1.2rem;
+}
+
+.card {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: linear-gradient(180deg, #1a2a4e, var(--card));
+  padding: 1rem;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.wallet-box {
+  display: grid;
+  justify-items: end;
+  gap: 0.5rem;
+}
+
+.navbar {
+  margin-top: 1rem;
+  display: flex;
+  gap: 1rem;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.status {
+  color: var(--muted);
+}
+
+.page {
+  margin-top: 1rem;
+}
+
+.form {
+  max-width: 480px;
+  display: grid;
+  gap: 0.7rem;
+}
+
+input,
+textarea {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.6rem;
+  background: #101b34;
+  color: var(--text);
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 0.55rem 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  background: linear-gradient(90deg, var(--accent), #6ea2ff);
+  color: #001228;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.trade-box,
+.history-card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #111d39;
+  padding: 0.8rem;
+}
+
+.history-grid {
+  margin-top: 0.8rem;
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.error {
+  color: var(--error);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+@media (max-width: 720px) {
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .wallet-box {
+    justify-items: start;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+  }
+}
